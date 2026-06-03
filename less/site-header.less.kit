@@ -1,0 +1,81 @@
+
+.header-inner {
+	margin-bottom: clamp(2rem, 10vh, 4rem) !important;
+}
+
+.header-display-desktop {
+	flex-direction: column-reverse;
+	gap: 6px;
+}
+
+.header-actions--right {
+	align-items: baseline;
+}
+
+.header-title-nav-wrapper,
+.header-layout-nav-right .header-actions {
+	width: 100%;
+}
+
+@media screen and (min-width: 640px) {
+	.header-actions-action--cta .btn, .user-accounts-text-link, .cart-style-text, .icon-cart-quantity:not(.legacy-cart), .language-picker {
+		font-size: 0.8rem !important;
+		font-weight: 400;
+	}
+	
+	.header-actions-action--cta .btn {
+		border-radius: 3px !important;
+		padding: 4px 9px !important;
+	}
+}
+
+.user-accounts-text-link {
+	&::before {
+		.fontawesome;
+		color: @accent;
+		content: "\f2f6";
+		display: block;
+		height: 100%;
+		margin-right: 6px;
+		text-align: center;
+		width: 100%;
+	}
+	
+	&:hover {
+		&:before {
+			color: @black;
+		}
+	}
+}
+
+.header-actions-action--cta .btn {
+	display: inline-flex;
+	align-items: baseline;
+	
+	&::before {
+		.fontawesome;
+		color: @accent;
+		content: "\f0e0";
+		display: block;
+		height: 100%;
+		margin-right: 6px;
+		text-align: center;
+		width: 100%;
+	}
+}
+
+
+.header-nav-item:not(.header-nav-item--active) a {
+	box-shadow: inset 0 calc(0.25 * -1em) 0 -0.5px transparent;
+	padding: 1px 2px 2px;
+	position: relative;
+	text-decoration: none !important;
+	transition: all ease-in-out 0.15s;
+	z-index: 0;
+		
+	&:hover {
+		box-shadow: inset 0 calc(2 * -1em) 0 -1px @comic-yellow;
+		color: #000;
+		opacity: 1 !important;
+	}
+}

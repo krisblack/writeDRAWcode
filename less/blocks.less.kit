@@ -1,0 +1,104 @@
+.quote-block {
+	background-color: @lightAccent;
+	
+	figure {
+	 padding: 1rem 2rem;
+		
+		figcaption {
+			font-size: 0.9rem !important;
+		}
+	}
+}
+
+.newsletter-block {
+	
+	.newsletter-form-header-title {
+		margin-bottom: 0;
+	}
+	
+	.newsletter-form-header-description {
+		p {
+			line-height: 1.1;
+			margin: 0;
+			padding: 0.5rem 0;
+		}
+	}
+	
+	.newsletter-form-body {
+		padding-bottom: 0;
+	}
+	
+	.newsletter-form-name-fieldset {
+		display: flex;
+		justify-content: space-between;
+		gap: 10px;
+	}
+	.newsletter-form-fields-wrapper {
+		display: block;
+		flex-grow: 1;
+		min-width: auto;
+	}
+
+	.newsletter-form-fields-wrapper,
+	.newsletter-form-button-wrapper {
+		margin-top: 0 !important;
+		padding: 0;
+	}
+	
+	.newsletter-form-field-wrapper {
+		min-width: auto;
+		flex-grow: 1;
+		
+		&.field.email {
+			min-width: 100%;
+		}
+	}
+	
+	.newsletter-form-field-element, 
+	.newsletter-form-button {
+		padding: 0.7rem 1rem !important;
+	}
+	
+	.newsletter-form-footnote {
+		display: none;
+		visibility: hidden;
+	}
+		
+	.newsletter-form-button:hover .newsletter-form-button-label {
+		//color: @white !important;
+	}
+}
+
+.form-fields {
+	.field-element {
+		border: 2px solid @black;
+		box-shadow: inset 2px 2px 8px rgba(0,0,0,0.25) !important;
+		//padding: 0.5rem 1rem !important;
+	}
+}
+
+.sqs-block-summary-v2 .summary-block-setting-design-list .summary-item {
+	margin-bottom: 0 !important;
+	padding-bottom: 0 !important;
+	
+	.summary-read-more-link {
+		display: inline;
+	}
+}
+
+.summary-metadata-item {
+	opacity: 1 !important;
+}
+
+.summary-metadata-container,
+.summary-title,
+.summary-excerpt {
+	margin-bottom: 4px !important;
+}
+
+@media screen and (max-width: 767px ) {
+	.user-items-list {
+		padding-left: 6vw;
+		padding-right: 6vw;
+	}
+}

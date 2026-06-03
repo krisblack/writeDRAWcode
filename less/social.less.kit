@@ -1,0 +1,96 @@
+.header-icon,
+.sqs-block-socialaccountlinks-v2 .sqs-svg-icon--wrapper {
+	display: flex;
+	
+	&[href*="patreon"],
+	&[href*="mastodon"],
+	&[href*="?format=rss"] {
+		&::before {
+			display: block;
+			height: 100%;
+			text-align: center;
+			width: 100%;
+		}
+		
+		svg {
+			display: none;
+			visibility: hidden;
+		}
+	}
+
+	&[href*="patreon"],
+	&[href*="mastodon"] {
+		&::before {
+			.fontawesomeBrands;
+		}
+	}
+
+	&[href*="?format=rss"] {
+		&::before {
+			.fontawesome;
+		}
+	}
+
+	&[href*="patreon"] {
+	
+		&::before {
+			content: "\f3d9";
+		}
+	}
+
+	&[href*="mastodon"] {
+	
+		&::before {
+			content: "\f4f6";
+		}
+	}
+
+	&[href*="?format=rss"] {
+	
+		&::before {
+			content: "\f09e";
+		}
+	}
+}
+
+.header-menu-actions-action--social .header-icon {
+	
+	&[href*="patreon"],
+	&[href*="mastodon"],
+	&[href*="?format=rss"] {
+		&::before {
+			color: @black;
+			font-size: 1.3rem;
+		}
+	}
+}
+
+
+.header-actions-action--social .header-icon {
+	
+	&[href*="patreon"],
+	&[href*="mastodon"],
+	&[href*="?format=rss"] {
+		&::before {
+			color: @black;
+			font-size: 0.8rem;
+		}
+		
+	}
+	
+	&:hover {
+		transform: scale(1.2);
+	}
+}
+
+.sqs-block-socialaccountlinks-v2 .sqs-svg-icon--wrapper {
+	
+	&[href*="patreon"],
+	&[href*="mastodon"],
+	&[href*="?format=rss"] {
+		&::before {
+			color: @white;
+			font-size: 0.8rem;
+		}
+	}
+}
